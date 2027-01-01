@@ -2,7 +2,7 @@
 稳定版存档：<https://github.com/babn2026/chrome-offline-installer/releases>
 
 最近一次检测更新时间（UTC+8）：
-2027-01-01 05:12:47
+2027-01-01 13:33:45
 
 ## Contents
 
